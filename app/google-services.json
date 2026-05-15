@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "569543889951",
+    "project_id": "skillswap-ac2d2",
+    "storage_bucket": "skillswap-ac2d2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569543889951:android:2baf5199c9586ac55bb12a",
+        "android_client_info": {
+          "package_name": "com.example.skillswap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKCfjrDFJN8MnWVZe5WSPiYk6GeosbxsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
